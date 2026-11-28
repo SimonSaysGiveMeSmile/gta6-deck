@@ -1,0 +1,23 @@
+# GTA6 Deck
+
+> GTA6 Deck is an open-source, animated full-screen slide deck (Next.js, React, TypeScript, Framer Motion, Tailwind CSS) that pitches GTA:SF, a browser-based, GTA-inspired open-world game set in San Francisco ("Bay Area Founder Simulator") that was built with vibe coding and Claude. The deck has 9 slides and embeds the live game from https://gtasf.lol.
+
+- What it is: a web presentation / pitch deck, not the game itself
+- Stack: Next.js 16 App Router, React 19, TypeScript, Framer Motion, Tailwind CSS 4
+- Navigation: arrow keys, Space, mouse wheel, swipe and navigation dots
+- Game presented: https://gtasf.lol
+- Run locally: npm install, then npm run dev
+- License: MIT
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/README.md): overview, features, setup and project structure
+- [Deck](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/src/components/Deck.tsx): the ordered list of slides
+- [Slide navigation hook](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/src/hooks/useSlideNavigation.ts): keyboard, wheel and touch input
+- [Slides folder](https://github.com/SimonSaysGiveMeSmile/gta6-deck/tree/master/src/components/slides): one component per slide
+
+## Optional
+
+- [Layout and metadata](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/src/app/layout.tsx): SEO, Open Graph and Twitter card metadata
+- [Changelog](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/CHANGELOG.md)
+- [License](https://github.com/SimonSaysGiveMeSmile/gta6-deck/blob/master/LICENSE)
